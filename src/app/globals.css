@@ -1,0 +1,246 @@
+/* Britain Off Map — Master Design System & Tokens */
+
+:root {
+  /* Brand Color Tokens */
+  --color-orange: #E06D3B;
+  --color-orange-hover: #CC5C2C;
+  --color-orange-glow: rgba(224, 109, 59, 0.18);
+  --color-orange-tint: rgba(224, 109, 59, 0.08);
+
+  --color-navy: #0A1118;
+  --color-navy-surface: #101B27;
+  --color-navy-card: #142130;
+  --color-navy-border: rgba(255, 255, 255, 0.09);
+
+  --color-cream: #F8F5EE;
+  --color-cream-surface: #EFEBE0;
+  --color-cream-card: #FFFFFF;
+  --color-cream-border: #E0D9CB;
+
+  --color-charcoal: #1E2227;
+  --color-charcoal-muted: #5C626C;
+  --color-charcoal-light: #888E99;
+
+  --color-white: #FFFFFF;
+  --color-white-muted: rgba(255, 255, 255, 0.72);
+  --color-white-faint: rgba(255, 255, 255, 0.12);
+
+  /* Typography Stacks */
+  --font-editorial: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-body: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  /* Spacing Scale */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6.5rem;
+
+  /* Layout Widths */
+  --container-max: 1240px;
+  --container-padding: 1.5rem;
+
+  /* Transitions */
+  --ease-cinematic: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: all 0.35s var(--ease-cinematic);
+  --transition-fast: all 0.18s ease-out;
+
+  /* Elevation */
+  --shadow-subtle: 0 4px 20px rgba(10, 17, 24, 0.04);
+  --shadow-card: 0 12px 32px rgba(10, 17, 24, 0.08);
+  --shadow-dark: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+
+/* Base resets */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  line-height: 1.6;
+  color: var(--color-charcoal);
+  background-color: var(--color-cream);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Typography styles */
+h1, h2, h3, h4, .serif-heading {
+  font-family: var(--font-editorial);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: inherit;
+}
+
+p {
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Utility Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+.container-narrow {
+  width: 100%;
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+/* Editorial Coordinates & Badges */
+.coordinate-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-orange);
+}
+
+.documentary-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--color-cream-border);
+  background: rgba(255, 255, 255, 0.75);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  border-radius: 2px;
+}
+
+.documentary-stamp-dark {
+  border-color: var(--color-navy-border);
+  background: rgba(20, 33, 48, 0.6);
+  color: var(--color-white-muted);
+}
+
+/* Primary Button Styling */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  background-color: var(--color-orange);
+  color: var(--color-white);
+  padding: 0.95rem 1.85rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: var(--transition-smooth);
+  box-shadow: 0 4px 14px rgba(224, 109, 59, 0.32);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-orange-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(224, 109, 59, 0.45);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  background: transparent;
+  color: var(--color-white);
+  padding: 0.95rem 1.85rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 2px;
+  backdrop-filter: blur(8px);
+  transition: var(--transition-smooth);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-white);
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Cartographic Background Line Patterns */
+.bg-map-grid {
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-map-grid-dark {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Editorial rule divider */
+.editorial-divider {
+  width: 100%;
+  height: 1px;
+  background: var(--color-cream-border);
+  margin: 3rem 0;
+}
+
+/* Media query adjustments */
+@media (max-width: 768px) {
+  :root {
+    --container-padding: 1.15rem;
+  }
+  
+  .btn-primary, .btn-secondary {
+    padding: 0.85rem 1.4rem;
+    font-size: 0.8rem;
+    width: 100%;
+  }
+}

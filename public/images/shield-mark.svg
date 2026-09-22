@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield outline -->
+  <path d="M32 4L10 12V32C10 46 19.5 56.5 32 60C44.5 56.5 54 46 54 32V12L32 4Z" fill="#0B131C" stroke="#E06D3B" stroke-width="2.5" stroke-linejoin="round"/>
+  
+  <!-- Subtle contour map curves inside shield -->
+  <path d="M16 28C22 25 28 29 36 26C42 24 46 26 48 28" stroke="#E06D3B" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="2 2" fill="none"/>
+  <path d="M14 36C22 33 28 38 38 35C44 33 48 36 50 38" stroke="#E06D3B" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="2 2" fill="none"/>
+  
+  <!-- Crosshair / Map Pin Center -->
+  <circle cx="32" cy="31" r="9" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.9"/>
+  <circle cx="32" cy="31" r="3" fill="#E06D3B"/>
+  
+  <!-- Cardinal ticks -->
+  <line x1="32" y1="18" x2="32" y2="21" stroke="#E06D3B" stroke-width="1.75" stroke-linecap="round"/>
+  <line x1="32" y1="41" x2="32" y2="44" stroke="#E06D3B" stroke-width="1.75" stroke-linecap="round"/>
+  <line x1="19" y1="31" x2="22" y2="31" stroke="#E06D3B" stroke-width="1.75" stroke-linecap="round"/>
+  <line x1="42" y1="31" x2="45" y2="31" stroke="#E06D3B" stroke-width="1.75" stroke-linecap="round"/>
+
+  <!-- Compass Needle Diamond -->
+  <path d="M32 24L34.5 31L32 30L29.5 31L32 24Z" fill="#E06D3B"/>
+  <path d="M32 38L34.5 31L32 32L29.5 31L32 38Z" fill="#FFFFFF" fill-opacity="0.8"/>
+</svg>
