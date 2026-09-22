@@ -11,10 +11,11 @@ export const Footer: React.FC = () => {
           <div className={styles.brandCol}>
             <a href="#" className={styles.logo} aria-label="Britain Off Map">
               <Image
-                src="/images/shield-mark.svg"
-                alt="Britain Off Map Shield"
-                width={36}
-                height={36}
+                src="/images/logo.jpg"
+                alt="Britain Off Map Logo"
+                width={44}
+                height={44}
+                className={styles.footerLogoImg}
               />
               <div className={styles.logoText}>
                 <span className={styles.logoBritain}>BRITAIN</span>

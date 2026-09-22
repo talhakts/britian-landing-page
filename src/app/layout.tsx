@@ -18,7 +18,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Britain Off Map — Britain's Forgotten Places & Hidden Stories",
+  title: "Britain Off Map | Britain's Forgotten Places & Hidden Stories",
   description:
     "Britain Off Map explores Britain's forgotten towns, hidden places, unusual stories and changing communities through cinematic documentary videos.",
   keywords: [
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Britain Off Map — Britain's Forgotten Places & Hidden Stories",
+    title: "Britain Off Map | Britain's Forgotten Places & Hidden Stories",
     description:
       "Exploring the forgotten places, hidden stories and changing communities of Britain.",
     url: "https://britainoffmap.com",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Britain Off Map — Britain's Forgotten Places & Hidden Stories",
+    title: "Britain Off Map | Britain's Forgotten Places & Hidden Stories",
     description:
       "Exploring the forgotten places, hidden stories and changing communities of Britain.",
     images: ["/images/hero-street.jpg"],

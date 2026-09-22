@@ -39,6 +39,12 @@
   filter: drop-shadow(0 6px 18px rgba(224, 109, 59, 0.3));
 }
 
+.brandLogoImg {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--color-orange);
+}
+
 .statementTag {
   font-family: var(--font-mono);
   font-size: 0.78rem;

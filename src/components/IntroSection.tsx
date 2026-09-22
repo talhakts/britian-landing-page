@@ -60,7 +60,7 @@ export const IntroSection: React.FC = () => {
             </div>
 
             <p className={styles.closingThought}>
-              We travel with a slow camera and genuine curiosity — documenting the
+              We travel with a slow camera and genuine curiosity, documenting the
               quiet shifts, industrial remnants, and human resilience across England,
               Scotland, and Wales.
             </p>
@@ -86,7 +86,7 @@ export const IntroSection: React.FC = () => {
               house by the sea costs less than a car.&rdquo;
             </blockquote>
             <div className={styles.quoteSource}>
-              <strong>Britain Off Map</strong> &mdash; Field Journal Notes
+              <strong>Britain Off Map</strong> &bull; Field Journal Notes
             </div>
           </div>
         </div>

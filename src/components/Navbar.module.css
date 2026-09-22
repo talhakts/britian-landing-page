@@ -38,6 +38,13 @@
   transition: transform 0.3s ease;
 }
 
+.navbarLogoImg {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--color-orange);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
 .logo:hover .shieldWrapper {
   transform: rotate(-5deg) scale(1.05);
 }

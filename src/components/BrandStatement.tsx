@@ -39,13 +39,14 @@ export const BrandStatement: React.FC = () => {
       </div>
 
       <div className={`container ${styles.statementContainer}`}>
-        {/* Shield Emblem */}
+        {/* Shield / Brand Emblem */}
         <div className={styles.shieldEmblem}>
           <Image
-            src="/images/shield-mark.svg"
-            alt="Britain Off Map Shield Emblem"
-            width={54}
-            height={54}
+            src="/images/logo.jpg"
+            alt="Britain Off Map Official Logo"
+            width={72}
+            height={72}
+            className={styles.brandLogoImg}
           />
         </div>
 
@@ -65,7 +66,7 @@ export const BrandStatement: React.FC = () => {
         <div className={styles.coordinateStamp}>
           <span className={styles.orangeLine} />
           <span className={styles.coordsText}>
-            54&deg;31&apos;N 1&deg;33&apos;W &mdash; DOCUMENTING THE UNRECORDED ISLES
+            54&deg;31&apos;N 1&deg;33&apos;W &bull; DOCUMENTING THE UNRECORDED ISLES
           </span>
           <span className={styles.orangeLine} />
         </div>

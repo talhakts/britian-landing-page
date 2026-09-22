@@ -15,7 +15,7 @@ export const EXPLORE_THEMES: ExploreTheme[] = [
     title: "Forgotten Towns",
     subtitle: "When the industry left",
     description:
-      "Places that once powered an empire — textile centres, coalfield settlements, and canal basins — and the reality of how their communities adapt today.",
+      "Places that once powered an empire: textile centres, coalfield settlements, and canal basins, and the reality of how their communities adapt today.",
     coordinates: "53°38'N 1°28'W",
     tag: "Post-Industrial Landscapes",
   },
@@ -45,7 +45,7 @@ export const EXPLORE_THEMES: ExploreTheme[] = [
     title: "Housing & Places",
     subtitle: "Where numbers tell a human story",
     description:
-      "Dissecting Britain's starkest regional property divides — from £30k northern terraces to hollowed-out coastal second-home enclaves.",
+      "Dissecting Britain's starkest regional property divides, from £30k northern terraces to hollowed-out coastal second-home enclaves.",
     coordinates: "54°41'N 1°33'W",
     tag: "Economic Realities",
   },

@@ -28,10 +28,11 @@ export const Navbar: React.FC = () => {
         <a href="#" className={styles.logo} aria-label="Britain Off Map Home">
           <div className={styles.shieldWrapper}>
             <Image
-              src="/images/shield-mark.svg"
-              alt="Britain Off Map Shield"
-              width={34}
-              height={34}
+              src="/images/logo.jpg"
+              alt="Britain Off Map Logo"
+              width={44}
+              height={44}
+              className={styles.navbarLogoImg}
               priority
             />
           </div>
