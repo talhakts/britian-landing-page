@@ -72,7 +72,7 @@ export const Hero: React.FC = () => {
             <span>WATCH ON YOUTUBE</span>
           </a>
 
-          <a href="#stories" className="btn-secondary" id="hero-explore-btn">
+          <a href="#explore" className="btn-secondary" id="hero-explore-btn">
             <span>EXPLORE THE CHANNEL</span>
             <svg
               width="16"

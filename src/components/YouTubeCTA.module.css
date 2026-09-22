@@ -77,38 +77,12 @@
 }
 
 .actionRow {
-  margin-bottom: 3.5rem;
+  margin-bottom: 0;
 }
 
 .actionRow a.btn-primary {
   padding: 1.15rem 2.5rem;
   font-size: 0.95rem;
-}
-
-.perksStrip {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 2.5rem;
-  padding-top: 2.5rem;
-  border-top: 1px solid var(--color-cream-border);
-  width: 100%;
-  max-width: 780px;
-}
-
-.perk {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: var(--color-charcoal);
-  letter-spacing: 0.02em;
-}
-
-.perk svg {
-  color: var(--color-orange);
 }
 
 @media (max-width: 768px) {
@@ -122,16 +96,9 @@
 
   .actionRow {
     width: 100%;
-    margin-bottom: 2.5rem;
   }
 
   .actionRow a {
     width: 100%;
-  }
-
-  .perksStrip {
-    flex-direction: column;
-    gap: 1.25rem;
-    align-items: flex-start;
   }
 }

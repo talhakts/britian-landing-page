@@ -32,7 +32,6 @@ export const Footer: React.FC = () => {
             <h4 className={styles.navTitle}>NAVIGATION</h4>
             <div className={styles.linkList}>
               <a href="#about">About</a>
-              <a href="#stories">Latest Stories</a>
               <a href="#explore">Themes</a>
               <a href="#youtube-cta">Subscribe</a>
             </div>
@@ -41,7 +40,7 @@ export const Footer: React.FC = () => {
           <div className={styles.channelCol}>
             <h4 className={styles.navTitle}>OFFICIAL CHANNEL</h4>
             <p className={styles.channelDesc}>
-              Watch full-length 4K documentary episodes and field investigations.
+              Watch documentary episodes and field investigations.
             </p>
             <a
               href="https://www.youtube.com/@BritainOffMap0"

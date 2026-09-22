@@ -47,9 +47,6 @@ export const Navbar: React.FC = () => {
           <a href="#about" className={styles.navLink}>
             About
           </a>
-          <a href="#stories" className={styles.navLink}>
-            Videos
-          </a>
           <a href="#explore" className={styles.navLink}>
             Themes
           </a>
@@ -114,12 +111,8 @@ export const Navbar: React.FC = () => {
             <span className={styles.mobileLinkNum}>01</span>
             <span>About Britain Off Map</span>
           </a>
-          <a href="#stories" onClick={closeMenu} className={styles.mobileLink}>
-            <span className={styles.mobileLinkNum}>02</span>
-            <span>Featured Stories</span>
-          </a>
           <a href="#explore" onClick={closeMenu} className={styles.mobileLink}>
-            <span className={styles.mobileLinkNum}>03</span>
+            <span className={styles.mobileLinkNum}>02</span>
             <span>What We Explore</span>
           </a>
           <a
@@ -129,7 +122,7 @@ export const Navbar: React.FC = () => {
             onClick={closeMenu}
             className={styles.mobileLink}
           >
-            <span className={styles.mobileLinkNum}>04</span>
+            <span className={styles.mobileLinkNum}>03</span>
             <span>Official YouTube Channel</span>
           </a>
         </div>
