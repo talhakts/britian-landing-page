@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import styles from "./Footer.module.css";
 
 export const Footer: React.FC = () => {
@@ -34,6 +35,7 @@ export const Footer: React.FC = () => {
               <a href="#about">About</a>
               <a href="#explore">Themes</a>
               <a href="#youtube-cta">Subscribe</a>
+              <Link href="/credits/seaside-towns-35k">Image credits</Link>
             </div>
           </div>
 
