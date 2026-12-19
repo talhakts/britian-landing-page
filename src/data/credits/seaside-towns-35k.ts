@@ -1,8 +1,8 @@
 import { VideoCreditsData } from "./types";
 
 export const seasideTowns35kCredits: VideoCreditsData = {
-  videoTitle: "7 UK Seaside Towns Where Homes Cost Less Than a New Car",
-  youtubeUrl: "",
+  videoTitle: "7 UK Seaside Towns Where £35,000 Buys a House",
+  youtubeUrl: "https://www.youtube.com/watch?v=HTfee7sG_mc",
   changesNote:
     "Some images were cropped, zoomed (Ken Burns style) and colour-adjusted for the video.",
   credits: [
@@ -97,7 +97,7 @@ export const seasideTowns35kCredits: VideoCreditsData = {
   {
     "sceneNo": 15,
     "timecode": "1:12",
-    "location": "cropped",
+    "location": "United Kingdom",
     "photoTitle": "World War no. 2, cropped",
     "photographer": "The Manchester Guardian",
     "sourceName": "Wikimedia Commons",
@@ -416,7 +416,7 @@ export const seasideTowns35kCredits: VideoCreditsData = {
   {
     "sceneNo": 59,
     "timecode": "4:30",
-    "location": "Lloyds Bank High Street",
+    "location": "Reigate",
     "photoTitle": "Reigate, Lloyds Bank High Street",
     "photographer": "Michael Garlick",
     "sourceName": "Geograph",
@@ -900,7 +900,7 @@ export const seasideTowns35kCredits: VideoCreditsData = {
   {
     "sceneNo": 125,
     "timecode": "11:06",
-    "location": "IL",
+    "location": "Chicago",
     "photoTitle": "Second Floor Hallway, Samuel M. Nickerson Mansion, Driehaus Museum, Erie Street and Wabash Avenue, River North, Chicago, IL",
     "photographer": "w_lemay",
     "sourceName": "Wikimedia Commons",

@@ -1,190 +1,70 @@
-.heroSection {
+.hero {
   position: relative;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: #0A1118;
-  color: #FFFFFF;
-  padding-top: 7rem;
-  padding-bottom: 5rem;
-  overflow: hidden;
-}
-
-.imageBackdrop {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 1;
-}
-
-.heroImage {
-  object-fit: cover;
-  object-position: center;
-  filter: contrast(1.05) brightness(0.8);
-  transform: scale(1.02);
-  transition: transform 8s ease-out;
-}
-
-.heroSection:hover .heroImage {
-  transform: scale(1.06);
-}
-
-.vignette {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(
-    circle at center,
-    rgba(10, 17, 24, 0.3) 0%,
-    rgba(10, 17, 24, 0.85) 100%
-  );
-  pointer-events: none;
-}
-
-.gradientOverlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(10, 17, 24, 0.75) 0%,
-    rgba(10, 17, 24, 0.45) 45%,
-    rgba(10, 17, 24, 0.95) 100%
-  );
-  pointer-events: none;
-}
-
-.mapGridOverlay {
-  position: absolute;
-  inset: 0;
-  background-image: 
-    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 60px 60px;
-  pointer-events: none;
-}
-
-.contentWrapper {
-  position: relative;
-  z-index: 10;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  max-width: 960px;
+  min-height: min(100svh, 68rem);
+  background: var(--sky);
+  color: var(--on-sky);
+  overflow: clip;
+  transition: background-color 900ms ease, color 900ms ease;
 }
 
-.metaRow {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1.25rem;
-  margin-bottom: 2rem;
-}
-
-.liveDot {
-  width: 6px;
-  height: 6px;
+.disc {
+  position: absolute;
+  z-index: 0;
+  width: clamp(11rem, 27vw, 26rem);
+  aspect-ratio: 1;
   border-radius: 50%;
-  background-color: var(--color-orange);
-  box-shadow: 0 0 8px var(--color-orange);
-  display: inline-block;
+  background: var(--disc);
+  top: 34%;
+  left: 56%;
+  transition: background-color 900ms ease, top 1400ms ease, left 1400ms ease, width 1400ms ease;
 }
+:global([data-light="dawn"]) .disc { top: 46%; left: 14%; }
+:global([data-light="dusk"]) .disc { top: 48%; left: 60%; }
+:global([data-light="night"]) .disc { width: clamp(3.5rem, 6.5vw, 6rem); top: 35%; left: 64%; }
 
-.brandSubheading {
-  font-family: var(--font-body);
-  font-size: 0.88rem;
-  font-weight: 800;
-  letter-spacing: 0.28em;
-  color: var(--color-orange);
-  text-transform: uppercase;
-  margin-bottom: 1rem;
+.title {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, min(73%, 112svh)) minmax(0, 1fr);
+  align-items: start;
+  padding-top: clamp(0.5rem, 1.6vh, 1.5rem);
 }
+.mark { line-height: 0; }
+.mark svg { width: 100%; height: auto; }
+.intro { padding-left: clamp(1.5rem, 2.6vw, 2.5rem); max-width: 27rem; }
+.tagline { font-size: clamp(1.6rem, 2.35vw, 2.3rem); line-height: 1.08; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 0.6rem; }
 
-.mainHeadline {
-  font-size: clamp(2.5rem, 5.5vw, 4.4rem);
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  color: #FFFFFF;
-  margin-bottom: 1.75rem;
-  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+.scene {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 auto;
+  min-height: 19rem;
+  margin-top: -1.5rem;
+  margin-bottom: -1px;
+  pointer-events: none;
 }
+.scene svg { position: absolute; inset: 0; }
+.scene a { pointer-events: auto; }
 
-.headlineHighlight {
-  color: #F8F5EE;
-  font-style: italic;
-  font-weight: 400;
+.strip { position: relative; z-index: 3; background: var(--navy); color: var(--cream); padding-block: 0.5rem 1.5rem; }
+.stripRow { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; flex-wrap: wrap; }
+.latest { max-width: 31rem; display: flex; align-items: center; gap: 1.1rem; text-decoration: none; }
+.latest img { width: 8.5rem; height: auto; flex: none; }
+.label { display: block; color: var(--coral); font-weight: 600; font-size: 1rem; }
+.latestTitle { display: block; font-size: 1.3rem; line-height: 1.2; font-weight: 700; max-width: 25ch; text-wrap: balance; }
+.latest:hover .latestTitle { text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
+
+@media (max-width: 1020px) {
+  .title { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+  .intro { margin-left: 0; padding-left: 0; max-width: 34rem; }
 }
-
-.supportingCopy {
-  font-size: clamp(1.1rem, 2vw, 1.35rem);
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.88);
-  max-width: 680px;
-  margin-bottom: 2.75rem;
-  font-weight: 400;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
-}
-
-.buttonGroup {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1.25rem;
-  margin-bottom: 3.5rem;
-}
-
-.fieldNote {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  width: 100%;
-  max-width: 500px;
-}
-
-.fieldNoteLine {
-  width: 36px;
-  height: 1px;
-  background-color: rgba(255, 255, 255, 0.25);
-  flex-shrink: 0;
-}
-
-.fieldNoteText {
-  font-size: 0.8rem;
-  letter-spacing: 0.06em;
-  color: rgba(255, 255, 255, 0.55);
-  text-transform: uppercase;
-}
-
-@media (max-width: 768px) {
-  .heroSection {
-    padding-top: 6.5rem;
-    padding-bottom: 4rem;
-    min-height: auto;
-  }
-
-  .metaRow {
-    gap: 0.75rem;
-    margin-bottom: 1.25rem;
-  }
-
-  .mainHeadline {
-    margin-bottom: 1.25rem;
-  }
-
-  .supportingCopy {
-    margin-bottom: 2rem;
-  }
-
-  .buttonGroup {
-    flex-direction: column;
-    width: 100%;
-    gap: 0.85rem;
-    margin-bottom: 2.5rem;
-  }
-
-  .buttonGroup a {
-    width: 100%;
-  }
+@media (max-width: 720px) {
+  .hero { min-height: 0; }
+  .scene { flex: 0 0 20rem; min-height: 0; margin-top: 2.5rem; }
+  .disc { top: 38%; left: 52%; width: 12rem; }
+  .latest img { width: 7rem; }
+  .latestTitle { font-size: 1.15rem; }
 }

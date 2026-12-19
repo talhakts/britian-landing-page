@@ -1,0 +1,17 @@
+.section { background: var(--coral); padding-block: clamp(4rem, 8vw, 7rem); }
+.layout { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: end; }
+.layout p { font-size: 1.3125rem; line-height: 1.45; max-width: 34rem; }
+.link { display: inline-block; margin-top: 1.25rem; font-weight: 700; font-size: 1.3125rem; }
+.link:hover { text-decoration-thickness: 0.16em; }
+.names { grid-column: 1 / -1; columns: 3; column-gap: clamp(1.5rem, 4vw, 4rem); padding-top: 1.75rem; border-top: 3px solid var(--navy); font-weight: 600; font-size: 1.125rem; line-height: 1.5; }
+.names li { display: inline; }
+.names li:not(:last-child)::after { content: ", "; }
+.layout .more { display: none; }
+@media (max-width: 1000px) { .names { columns: 2; } }
+@media (max-width: 700px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .names { columns: 1; }
+  /* 60 names on a phone, then a link to the rest: see ON_PHONES. */
+  .names li:nth-child(n + 61) { display: none; }
+  .layout .more { display: block; margin-top: -1.25rem; font-weight: 600; font-size: 1.125rem; }
+}

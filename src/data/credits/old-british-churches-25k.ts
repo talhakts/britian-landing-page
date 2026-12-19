@@ -1,0 +1,526 @@
+import { VideoCreditsData } from "./types";
+
+export const oldBritishChurchesCredits: VideoCreditsData = {
+  videoTitle: "You Can Buy an Old British Church for £25,000 | Why Nobody Does",
+  youtubeUrl: "https://www.youtube.com/watch?v=rmYutCNt_qA",
+  changesNote:
+    "Some images were cropped, zoomed (Ken Burns style) and colour-adjusted for the video. The map backgrounds use Esri World Imagery, and the coastlines come from Natural Earth.",
+  credits: [
+    {
+      "sceneNo": 1,
+      "timecode": "0:00",
+      "alsoAt": [
+        "0:36",
+        "9:39"
+      ],
+      "location": "Trewern, Powys",
+      "photoTitle": "Trewern Chapel",
+      "photographer": "Richard Law",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/2343985",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 2,
+      "timecode": "0:10",
+      "alsoAt": [
+        "0:58"
+      ],
+      "location": "Culross, Fife",
+      "photoTitle": "Culross Abbey, Fife, Scotland",
+      "photographer": "Kim Traynor",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Culross_Abbey,_Fife,_Scotland.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "sceneNo": 3,
+      "timecode": "0:30",
+      "location": "Welshpool, Powys",
+      "photoTitle": "A stile on Offa's Dyke Path with Welshpool in the Severn valley behind",
+      "photographer": "Jeremy Bolwell",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/2060287",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 4,
+      "timecode": "0:40",
+      "location": "Buttington, Powys",
+      "photoTitle": "A458 at Buttington",
+      "photographer": "Stephen McKay",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/3846406",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 5,
+      "timecode": "0:54",
+      "location": "Culross, Fife",
+      "photoTitle": "CULROSS ABBEY VIEW TOWARDS THE ABBEY CHURCH",
+      "photographer": "HARTLEPOOLMARINA2014",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CULROSS_ABBEY_VIEW_TOWARDS_THE_ABBEY_CHURCH.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "sceneNo": 6,
+      "timecode": "1:09",
+      "location": "Culross, Fife",
+      "photoTitle": "Sir George Bruce monument, Culross Abbey",
+      "photographer": "Kim Traynor",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_George_Bruce_monument,_Culross_Abbey.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "sceneNo": 7,
+      "timecode": "1:13",
+      "location": "Culross, Fife",
+      "photoTitle": "Culross Abbey 20080505 - effigies",
+      "photographer": "Otter",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Culross_Abbey_20080505_-_effigies.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "sceneNo": 8,
+      "timecode": "1:20",
+      "location": "Langley Park, County Durham",
+      "photoTitle": "St Andrew's Methodist Chapel, Langley Park",
+      "photographer": "Mick Garratt",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/30063",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 9,
+      "timecode": "1:27",
+      "location": "Blaenavon, Torfaen",
+      "photoTitle": "Forge Road houses, Forgeside, Blaenavon",
+      "photographer": "Jaggery",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/2850728",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 10,
+      "timecode": "1:34",
+      "location": "Tipton, West Midlands",
+      "photoTitle": "Park Methodist Church, Binfield Street, Dudley",
+      "photographer": "Richard Law",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/2257609",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 11,
+      "timecode": "1:46",
+      "location": "Treorchy, Rhondda",
+      "photoTitle": "Bethlehem Chapel, Treorchy",
+      "photographer": "Alan Hughes",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/5584499",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 12,
+      "timecode": "1:53",
+      "location": "Tonypandy, Rhondda",
+      "photoTitle": "Front of Trinity English Calvinistic Methodist Chapel",
+      "photographer": "Victuallers",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_of_Trinity_English_Calvinistic_Methodist_Chapel.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "sceneNo": 13,
+      "timecode": "2:00",
+      "location": "Cranworth, Norfolk",
+      "photoTitle": "St Mary's church",
+      "photographer": "Evelyn Simak",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/704114",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 14,
+      "timecode": "2:07",
+      "location": "Pontypridd, Rhondda Cynon Taf",
+      "photoTitle": "Elim Chapel (2)",
+      "photographer": "Aderixon",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elim_Chapel_(2).jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "sceneNo": 15,
+      "timecode": "2:14",
+      "location": "Skinningrove, North Yorkshire",
+      "photoTitle": "The Methodist Chapel, Skinningrove",
+      "photographer": "Bill Henderson",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/3556132",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 16,
+      "timecode": "2:40",
+      "location": "Pwllheli, Gwynedd",
+      "photoTitle": "Capel Salem, Pwllheli",
+      "photographer": "Tom Parnell from Scottish Borders, Scotland",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capel_Salem,_Pwllheli_(48214335761).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 17,
+      "timecode": "3:16",
+      "location": "Upton, North Yorkshire",
+      "photoTitle": "Derelict Chapel, Upton Hill, Upton",
+      "photographer": "habiloid",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/6849211",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 18,
+      "timecode": "3:19",
+      "alsoAt": [
+        "11:09"
+      ],
+      "location": "Treorchy, Rhondda",
+      "photoTitle": "Derelict former Tabernacle chapel, Treorchy",
+      "photographer": "Jaggery",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/2790411",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 19,
+      "timecode": "3:38",
+      "location": "Aberdeen",
+      "photoTitle": "St Mary's Church, King Street, Aberdeen",
+      "photographer": "Watty62",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Church,_King_Street,_Aberdeen.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "sceneNo": 20,
+      "timecode": "3:45",
+      "location": "Great Cornard, Suffolk",
+      "photoTitle": "St Andrew's Church, Great Cornard, Suffolk 02",
+      "photographer": "j_asmin",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Andrew%27s_Church,_Great_Cornard,_Suffolk_02.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "sceneNo": 21,
+      "timecode": "3:54",
+      "location": "Bourne, Lincolnshire",
+      "photoTitle": "A leak in the roof of the Abbey Church at Bourne, Lincolnshire",
+      "photographer": "Rex Needle",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/4367423",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 22,
+      "timecode": "4:05",
+      "location": "Witton Park, County Durham",
+      "photoTitle": "Witton Park Methodist Chapel",
+      "photographer": "Peter Robinson",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/1835038",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 23,
+      "timecode": "4:13",
+      "location": "Eye, Suffolk",
+      "photoTitle": "Eye, St. Peter and St. Paul's Church: The nave showing more of the roof",
+      "photographer": "Michael Garlick",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/7529657",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 24,
+      "timecode": "4:53",
+      "location": "Pwllheli, Gwynedd",
+      "photoTitle": "Capel Salem Hall, Pwllheli",
+      "photographer": "Tom Parnell from Scottish Borders, Scotland",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capel_Salem_Hall,_Pwllheli_(48161139036).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 25,
+      "timecode": "4:58",
+      "location": "Abersoch, Gwynedd",
+      "photoTitle": "Aber-Soch Welsh Independent Chapel",
+      "photographer": "GeraintTudur2",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aber-Soch_Welsh_Independent_Chapel.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "sceneNo": 26,
+      "timecode": "5:38",
+      "location": "Newchurch, Isle of Wight",
+      "photoTitle": "Graveyard Path",
+      "photographer": "Chris McAuley",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/2693778",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 27,
+      "timecode": "6:18",
+      "location": "Marsett, North Yorkshire",
+      "photoTitle": "Marsett Methodist Chapel",
+      "photographer": "Chris Heaton",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/4749795",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 28,
+      "timecode": "6:26",
+      "location": "Marsett, North Yorkshire",
+      "photoTitle": "Marsett Methodist Church",
+      "photographer": "Andrew Abbott",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/6155241",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 29,
+      "timecode": "7:00",
+      "location": "Castle Howard, North Yorkshire",
+      "photoTitle": "Stained Glass Window in Chapel, Castle Howard, Yorkshire",
+      "photographer": "Christine Matthews",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/4110539",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 30,
+      "timecode": "7:06",
+      "location": "Cirencester, Gloucestershire",
+      "photoTitle": "Stained glass window, St John the Baptist church, Cirencester",
+      "photographer": "Julian P Guffogg",
+      "sourceName": "Geograph via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stained_glass_window,_St_John_the_Baptist_church,_Cirencester.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 31,
+      "timecode": "7:11",
+      "location": "Brickendon, Hertfordshire",
+      "photoTitle": "Brickendon Chapel of the Holy Cross and St Alban truss roof ceiling Hertfordshire England 01",
+      "photographer": "Acabashi",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brickendon_Chapel_of_the_Holy_Cross_and_St_Alban_truss_roof_ceiling_Hertfordshire_England_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "sceneNo": 32,
+      "timecode": "7:18",
+      "location": "Crewkerne, Somerset",
+      "photoTitle": "Crewkerne, St. Bartholomew's Church: The nave with its high wagon roof",
+      "photographer": "Michael Garlick",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/6350335",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 33,
+      "timecode": "7:40",
+      "location": "Hirwaun, Rhondda Cynon Taf",
+      "photoTitle": "Nebo Chapel, Hirwaun",
+      "photographer": "Darren W Rees",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/899713",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 34,
+      "timecode": "7:53",
+      "location": "Taff's Well, Rhondda Cynon Taf",
+      "photoTitle": "Taffs Well Cardiff Road by Malost",
+      "photographer": "Malost",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taffs-Well-Cardiff-Road-by-Malost.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "sceneNo": 35,
+      "timecode": "8:03",
+      "location": "Ingleton, North Yorkshire",
+      "photoTitle": "Ingleton Methodist church",
+      "photographer": "Bill Harrison",
+      "sourceName": "Geograph via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ingleton_Methodist_church_-_geograph.org.uk_-_6021384.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 36,
+      "timecode": "8:13",
+      "location": "Hay-on-Wye, Powys",
+      "photoTitle": "Albion Terrace, Hay-on-Wye, December 2022",
+      "photographer": "Dominic Nelson",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albion_Terrace,_Hay-on-Wye,_December_2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "sceneNo": 37,
+      "timecode": "8:23",
+      "location": "Pwllheli, Gwynedd",
+      "photoTitle": "Capel Salem, Pwllheli",
+      "photographer": "Tom Parnell from Scottish Borders, Scotland",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capel_Salem,_Pwllheli.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 38,
+      "timecode": "8:31",
+      "location": "Pwllheli, Gwynedd",
+      "photoTitle": "Capel Salem, Pwllheli",
+      "photographer": "Tom Parnell from Scottish Borders, Scotland",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capel_Salem,_Pwllheli_(48161214681).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 39,
+      "timecode": "8:39",
+      "location": "Pwllheli, Gwynedd",
+      "photoTitle": "Capel Salem Hall, Pwllheli",
+      "photographer": "Tom Parnell from Scottish Borders, Scotland",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capel_Salem_Hall,_Pwllheli.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 40,
+      "timecode": "8:59",
+      "location": "Cefn-coed-y-cymmer, Merthyr Tydfil",
+      "photoTitle": "Cefn-coed-y-cymmer, viewed from Cefn viaduct",
+      "photographer": "Gareth James",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/1998545",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 41,
+      "timecode": "9:09",
+      "location": "Witton Park, County Durham",
+      "photoTitle": "New church in Witton Park",
+      "photographer": "Philip Barker",
+      "sourceName": "Geograph via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_church_in_Witton_Park_-_geograph.org.uk_-_1733108.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 42,
+      "timecode": "10:28",
+      "location": "Merthyr Tydfil",
+      "photoTitle": "Norman Terrace, Merthyr Tydfil",
+      "photographer": "John Lord",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/2791215",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 43,
+      "timecode": "10:35",
+      "location": "Esh Winning, County Durham",
+      "photoTitle": "Esh Winning Methodist Church",
+      "photographer": "Trevor Littlewood",
+      "sourceName": "Geograph",
+      "sourceUrl": "https://www.geograph.org.uk/photo/6775971",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 44,
+      "timecode": "10:43",
+      "location": "Pwllheli, Gwynedd",
+      "photoTitle": "Capel Salem, Pwllheli",
+      "photographer": "Tom Parnell from Scottish Borders, Scotland",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capel_Salem,_Pwllheli_(48161193516).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "sceneNo": 45,
+      "timecode": "10:52",
+      "location": "Hanley, Stoke-on-Trent",
+      "photoTitle": "Bethesda, Stoke-on-Trent 12, Interior overview from Balcony",
+      "photographer": "Stepped",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bethesda,_Stoke-on-Trent_12,_Interior_overview_from_Balcony.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "sceneNo": 46,
+      "timecode": "11:01",
+      "location": "Conwy",
+      "photoTitle": "Former Welsh Baptist Chapel, Conwy 1",
+      "photographer": "Paul the Archivist",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Former_Welsh_Baptist_Chapel,_Conwy_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+  ],
+};

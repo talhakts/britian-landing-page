@@ -1,0 +1,4 @@
+.note { min-height: 3.6rem; }
+.note strong { font-weight: 700; }
+.note button { color: var(--coral); font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; padding-block: 0.25rem; }
+.note button:hover { color: var(--cream); }

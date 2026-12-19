@@ -1,21 +1,25 @@
-import { Navbar } from "@/components/Navbar";
-import { Hero } from "@/components/Hero";
-import { IntroSection } from "@/components/IntroSection";
-import { ExploreSection } from "@/components/ExploreSection";
-import { BrandStatement } from "@/components/BrandStatement";
-import { YouTubeCTA } from "@/components/YouTubeCTA";
+import type { Metadata } from "next";
+import { Films } from "@/components/Films";
 import { Footer } from "@/components/Footer";
+import { Hero } from "@/components/Hero";
+import { MapSection } from "@/components/MapSection";
+import { Photographers } from "@/components/Photographers";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (
-    <main>
-      <Navbar />
+    <>
+      <a href="#map" className="skip">
+        Skip to the map
+      </a>
       <Hero />
-      <IntroSection />
-      <ExploreSection />
-      <BrandStatement />
-      <YouTubeCTA />
+      <main>
+        <MapSection />
+        <Films />
+        <Photographers />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }

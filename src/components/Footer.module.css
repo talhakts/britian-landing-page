@@ -1,155 +1,32 @@
-.footer {
-  background-color: var(--color-navy);
-  color: #FFFFFF;
-  padding: 5rem 0 2.5rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-}
+.footer { position: relative; background: var(--navy); color: var(--cream); overflow: clip; }
+.inner { position: relative; padding-block: clamp(4rem, 9vw, 8rem) 2rem; }
+.pitch { max-width: 37rem; min-height: 19rem; }
+.pitch h2 { margin-bottom: 2rem; }
 
-.footerContainer {
-  position: relative;
-}
+.base { display: grid; grid-template-columns: auto auto minmax(0, 1fr); align-items: center; gap: 1rem 2rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #3a4f78; }
+.base nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-weight: 600; }
+.base nav a { text-decoration: none; padding-block: 0.4rem; }
+.base nav a:hover { text-decoration: underline; }
+.base p { justify-self: end; font-size: 1rem; line-height: 1.4; color: #b9c3d6; max-width: 30rem; }
 
-.topRow {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1.5fr;
-  gap: 4rem;
-  padding-bottom: 4rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.brandCol {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  max-width: 440px;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  margin-bottom: 1.25rem;
-  text-decoration: none;
-}
-
-.footerLogoImg {
-  border-radius: 50%;
-  object-fit: cover;
-  border: 1.5px solid var(--color-orange);
-}
-
-.logoText {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.05;
-}
-
-.logoBritain {
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  color: #FFFFFF;
-}
-
-.logoOffMap {
-  font-family: var(--font-body);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.28em;
-  color: var(--color-orange);
-}
-
-.tagline {
-  font-size: 0.92rem;
-  line-height: 1.65;
-  color: rgba(255, 255, 255, 0.65);
-}
-
-.navTitle {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.16em;
-  color: var(--color-orange);
-  margin-bottom: 1.25rem;
-  text-transform: uppercase;
-}
-
-.linkList {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.linkList a {
-  font-size: 0.88rem;
-  color: rgba(255, 255, 255, 0.7);
-  transition: var(--transition-fast);
-}
-
-.linkList a:hover {
-  color: #FFFFFF;
-  transform: translateX(3px);
-}
-
-.channelCol {
-  display: flex;
-  flex-direction: column;
-}
-
-.channelDesc {
-  font-size: 0.88rem;
-  line-height: 1.5;
-  color: rgba(255, 255, 255, 0.65);
-  margin-bottom: 1.25rem;
-}
-
-.ytChannelLink {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  color: var(--color-orange);
-  font-size: 0.84rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  transition: color 0.2s ease;
-}
-
-.ytChannelLink:hover {
-  color: #FFFFFF;
-}
-
-.bottomRow {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-top: 2rem;
-  font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.45);
-}
-
-.coordinates {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
+.lighthouse { overflow: visible; position: absolute; right: 0; bottom: 8.4rem; width: min(62rem, 78%); height: calc(100% - 8.4rem); }
+.rock { fill: #0c1729; }
+.rockCut { stroke: var(--navy-soft); stroke-width: 3; fill: none; stroke-linecap: round; }
+.sea { fill: #0c1729; opacity: 0.6; }
+.wave { stroke: var(--navy-soft); stroke-width: 3; stroke-linecap: round; }
+.tower { fill: var(--cream); }
+.band { fill: var(--coral); }
+.lamp { fill: #ffcb85; }
+.beam { transform-origin: 642px 112px; animation: sweep 9s ease-in-out infinite alternate; }
+@keyframes sweep {
+  from { transform: rotate(-7deg); opacity: 0.75; }
+  to { transform: rotate(9deg); opacity: 0.4; }
 }
 
 @media (max-width: 900px) {
-  .topRow {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-    padding-bottom: 2.5rem;
-  }
+  .pitch { min-height: 33rem; }
+  .base { grid-template-columns: auto minmax(0, 1fr); }
+  .base p { grid-column: 1 / -1; justify-self: start; }
+  .lighthouse { width: 100%; bottom: 15rem; height: 22rem; }
 }
-
-@media (max-width: 600px) {
-  .footer {
-    padding: 3.5rem 0 2rem;
-  }
-
-  .bottomRow {
-    flex-direction: column;
-    gap: 0.75rem;
-    align-items: flex-start;
-  }
-}
+@media (prefers-reduced-motion: reduce) { .beam { animation: none; } }
