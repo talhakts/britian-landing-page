@@ -1,8 +1,24 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "britainoffmap.vercel.app"
+        }
+      ],
+      "destination": "https://britainoffmap.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "britainoffmap.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "britainoffmap.vercel.app"
+        }
+      ],
       "destination": "https://britainoffmap.com/:path*",
       "permanent": true
     }
