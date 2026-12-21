@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "britainoffmap.vercel.app" }],
+      "destination": "https://britainoffmap.com/:path*",
+      "permanent": true
+    }
+  ]
+}
